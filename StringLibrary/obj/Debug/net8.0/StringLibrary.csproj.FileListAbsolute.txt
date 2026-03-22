@@ -1,0 +1,11 @@
+D:\Sofia\навчання\кросплатформи\lab1\StringLibrary\bin\Debug\net8.0\StringLibrary.deps.json
+D:\Sofia\навчання\кросплатформи\lab1\StringLibrary\bin\Debug\net8.0\StringLibrary.dll
+D:\Sofia\навчання\кросплатформи\lab1\StringLibrary\bin\Debug\net8.0\StringLibrary.pdb
+D:\Sofia\навчання\кросплатформи\lab1\StringLibrary\obj\Debug\net8.0\StringLibrary.GeneratedMSBuildEditorConfig.editorconfig
+D:\Sofia\навчання\кросплатформи\lab1\StringLibrary\obj\Debug\net8.0\StringLibrary.AssemblyInfoInputs.cache
+D:\Sofia\навчання\кросплатформи\lab1\StringLibrary\obj\Debug\net8.0\StringLibrary.AssemblyInfo.cs
+D:\Sofia\навчання\кросплатформи\lab1\StringLibrary\obj\Debug\net8.0\StringLibrary.csproj.CoreCompileInputs.cache
+D:\Sofia\навчання\кросплатформи\lab1\StringLibrary\obj\Debug\net8.0\StringLibrary.dll
+D:\Sofia\навчання\кросплатформи\lab1\StringLibrary\obj\Debug\net8.0\refint\StringLibrary.dll
+D:\Sofia\навчання\кросплатформи\lab1\StringLibrary\obj\Debug\net8.0\StringLibrary.pdb
+D:\Sofia\навчання\кросплатформи\lab1\StringLibrary\obj\Debug\net8.0\ref\StringLibrary.dll

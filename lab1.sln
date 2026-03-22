@@ -1,0 +1,37 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36202.13
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StringLibrary", "StringLibrary\StringLibrary.csproj", "{F9FE26E2-F370-4739-8491-65C4C6D4043F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ShowCase", "ShowCase\ShowCase.csproj", "{3BF9FCA6-32A4-40A7-8652-A5C0CF426971}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "StringLibraryTest", "StringLibraryTest\StringLibraryTest.csproj", "{202F9A89-CE13-4B0E-AD7A-C8D06B103365}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{F9FE26E2-F370-4739-8491-65C4C6D4043F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F9FE26E2-F370-4739-8491-65C4C6D4043F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F9FE26E2-F370-4739-8491-65C4C6D4043F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F9FE26E2-F370-4739-8491-65C4C6D4043F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{3BF9FCA6-32A4-40A7-8652-A5C0CF426971}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{3BF9FCA6-32A4-40A7-8652-A5C0CF426971}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{3BF9FCA6-32A4-40A7-8652-A5C0CF426971}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{3BF9FCA6-32A4-40A7-8652-A5C0CF426971}.Release|Any CPU.Build.0 = Release|Any CPU
+		{202F9A89-CE13-4B0E-AD7A-C8D06B103365}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{202F9A89-CE13-4B0E-AD7A-C8D06B103365}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{202F9A89-CE13-4B0E-AD7A-C8D06B103365}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{202F9A89-CE13-4B0E-AD7A-C8D06B103365}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {05F36085-7B94-4975-BD2C-28BEFF36CD3D}
+	EndGlobalSection
+EndGlobal
